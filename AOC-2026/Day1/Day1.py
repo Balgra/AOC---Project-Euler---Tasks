@@ -24,3 +24,14 @@ for key, value in top_three:
 print(prod)
 
 # That's the right answer! You are one gold star closer to collecting the present supplies.
+
+## Part 2
+
+bottom_three = sorted(input_dict.items(), key=lambda item: item[1], reverse=False)[:3]
+
+prod = 1
+
+for key, value in bottom_three:
+    prod *= int(key)
+
+print(prod)
